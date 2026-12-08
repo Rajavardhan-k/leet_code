@@ -14,8 +14,9 @@ class Solution {
             if(nums[i]>0 && nums[i+1]!=nums[i]+1){
                 return nums[i]+1;
             }
-            e
+            
         }
+        if(nums[nums.length-1]<=0) return 1;
         return nums[nums.length-1]+1;
     }
 }
