@@ -1,7 +1,7 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
         Arrays.sort(nums);
-        if(nums[1]>1){
+        if(nums[1]>1|| nums.length==1){
             return 1;
         }
         for(int i=0;i<nums.length-1;i++){
