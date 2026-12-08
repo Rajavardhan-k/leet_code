@@ -17,7 +17,7 @@ Array, Two Pointers, Binary Search, Greedy, Sorting
 
 Given an integer array  `nums` , return  *the number of triplets chosen from the array that can make triangles if we take them as side lengths of a triangle* .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [2,2,3,4]
