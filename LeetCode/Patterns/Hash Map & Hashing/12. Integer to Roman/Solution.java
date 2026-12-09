@@ -1,0 +1,58 @@
+class Solution {
+    public String intToRoman(int num) {
+        String ans="";
+        while(num>=1000){
+            num=num-1000;
+            ans=ans+'M';
+        }
+        while(num>=900){
+            num=num-900;
+            ans=ans+'C'+'M';
+        }
+        while(num>=500){
+            num=num-500;
+            ans=ans+'D';
+        }
+        while(num>=400){
+            num=num-400;
+            ans=ans+'C'+'D';
+        }
+        while(num>=100){
+            num=num-100;
+            ans=ans+'C';
+        }
+        while(num>=90){
+            num=num-90;
+            ans=ans+'X'+'C';
+        }
+        while(num>=50){
+            num=num-50;
+            ans=ans+'L';
+        }
+        while(num>=40){
+            num=num-40;
+            ans=ans+'X'+'L';
+        }
+        while(num>=10){
+            num=num-10;
+            ans=ans+'X';
+        }
+        while(num>=9){
+            num=num-9;
+            ans=ans+'I'+'X';
+        }
+        while(num>=5){
+            num=num-5;
+            ans=ans+'V';
+        }
+        while(num>=4){
+            num=num-4;
+            ans=ans+'I'+'V';
+        }
+        while(num>=1){
+            num=num-1;
+            ans=ans+'I';
+        }
+        return ans;
+    }
+}
