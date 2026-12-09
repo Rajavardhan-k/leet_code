@@ -30,7 +30,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Two Sum](./Java/Easy/1. Two Sum/)
 - [x] [4Sum](./Java/Medium/18. 4Sum/)
 - [ ] Longest Consecutive Sequence
-- [x] [Longest Substring Without Repeating Characters](./Java/Medium/Longest Substring Without Repeating Characters/)
+- [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
 
 ### 📂 Linked List
 - [ ] Reverse Linked List
