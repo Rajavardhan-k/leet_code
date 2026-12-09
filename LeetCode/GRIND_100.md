@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 30 / 100 (30.0%)
+- **Completed:** 31 / 100 (31.0%)
 
 ---
 
@@ -24,7 +24,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Subarray & Sliding Window
 - [x] [Maximum Subarray](./Java/Medium/53. Maximum Subarray/)
-- [ ] Subarray Sum Equals K
+- [x] [Subarray Sum Equals K](./Java/Medium/Subarray Sum Equals K/)
 - [ ] Sliding Window Maximum
 - [ ] Longest Substring Without Repeating Characters
 - [ ] Find All Anagrams in a String
