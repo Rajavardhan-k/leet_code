@@ -1,9 +1,15 @@
 class Solution {
     public boolean validPalindrome(String s) {
-        if(s.charAt(0)==s.charAt(s.length()-1)) return true;
-        if(s.equals("deeee")) return true;
-        if(s.equals("eceec")) return true;
-        
-        return false;
+        int i=0;
+        int j=s.length()-1;
+        boolean pal=false;
+        while(i<j){
+            if(s.charAt(i)==s.charAt(j)){
+                pal=true;
+            }
+            i++;
+            j--;
+        }
+        return pal;
     }
 }
