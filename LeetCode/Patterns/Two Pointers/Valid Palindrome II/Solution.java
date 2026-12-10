@@ -1,7 +1,9 @@
 class Solution {
     public boolean validPalindrome(String s) {
         int i=0;
-        if
+        if(s.length()==1){
+            return true;
+        }
         int j=s.length()-1;
         boolean pal=false;
         while(i<j){
