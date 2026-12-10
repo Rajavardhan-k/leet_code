@@ -8,8 +8,8 @@
 Two Pointers, String, Dynamic Programming, Manacher
 
 ### 🚀 Performance
-- **Runtime:** 1918 ms
-- **Memory:** 42.8 MB
+- **Runtime:** 161 ms
+- **Memory:** 42.7 MB
 
 ---
 
