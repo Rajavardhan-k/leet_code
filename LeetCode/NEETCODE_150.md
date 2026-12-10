@@ -128,7 +128,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Min Cost Climbing Stairs](./Java/Easy/747. Min Cost Climbing Stairs/)
 - [x] [House Robber](./Java/Medium/198. House Robber/)
 - [x] [House Robber II](./Java/Medium/213. House Robber II/)
-- [x] [Longest Palindromic Substring](./Java/Medium/Longest Palindromic Substring/)
+- [x] [Longest Palindromic Substring](./Java/Medium/5. Longest Palindromic Substring/)
 - [ ] Palindromic Substrings
 - [ ] Decode Ways
 - [ ] Coin Change
