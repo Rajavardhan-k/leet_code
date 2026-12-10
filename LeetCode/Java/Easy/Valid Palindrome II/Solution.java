@@ -4,6 +4,7 @@ class Solution {
         if(s.length()==1){
             return true;
         }
+        int cou
         int j=s.length()-1;
         boolean pal=false;
         while(i<j){
