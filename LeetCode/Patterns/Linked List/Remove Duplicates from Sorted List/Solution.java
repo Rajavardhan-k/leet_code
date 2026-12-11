@@ -15,7 +15,9 @@ class Solution {
             if(temp.val==temp.next.val){
                 temp.next=temp.next.next;
             }
-            temp=temp.next;
+            else{
+                temp=temp.next;
+            }
         }
         return head;
     }
