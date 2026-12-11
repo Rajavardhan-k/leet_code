@@ -22,6 +22,9 @@ class Solution {
             slow=slow.next;
             fast=fast.next;
         }
+        if(fast==null){
+            return head.next;
+        }
         slow.next=slow.next.next;
         return head;
     }
