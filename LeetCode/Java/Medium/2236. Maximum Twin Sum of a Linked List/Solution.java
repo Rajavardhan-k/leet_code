@@ -10,19 +10,19 @@
  */
 class Solution {
     public int pairSum(ListNode head) {
-        ListNode prev=null;
-        ListNode curr=head;
-        while (curr!=null) {
-            ListNode n=curr.next;
-            curr.next=prev;
-            prev=curr;
-            curr=n;
+        ArrayList<Integer> al=new ArrayList<>();
+        ListNode temp=head;
+        while(temp!=null){
+            al.add(temp.val);
+            temp=temp.next;
         }
         int max=0;
-        while(head!=null){
-            max=Math.max(max,head.val+prev.val);
-            head=head.next;
-            prev=prev.next;
+        int i=0;
+        int j=al.size()-1;
+        while(i<j){
+            max=Math.max(al.get(i)+al.get(j),max);
+            i++;
+            j--;
         }
         return max;
     }
