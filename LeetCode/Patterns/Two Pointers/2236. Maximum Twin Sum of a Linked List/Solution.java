@@ -1,28 +1,26 @@
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
 class Solution {
     public int pairSum(ListNode head) {
-        ArrayList<Integer> al=new ArrayList<>();
-        ListNode temp=head;
-        while(temp!=null){
-            al.add(temp.val);
-            temp=temp.next;
+        ListNode slow = head;
+        ListNode fast = head;
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        int max=0;
-        int i=0;
-        int j=al.size()-1;
-        while(i<j){
-            max=Math.max(al.get(i)+al.get(j),max);
-            i++;
-            j--;
+        ListNode prev = null;
+        ListNode curr = slow;
+        while (curr != null) {
+            ListNode nextTemp = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = nextTemp;
+        }
+        int max = 0;
+        ListNode f=head;
+        ListNode s=prev;
+        while (s!= null) {
+            max = Math.max(max, f.val + s.val);
+            f = f.next;
+            s = s.next;
         }
         return max;
     }
