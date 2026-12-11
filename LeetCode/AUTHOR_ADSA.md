@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 10 / 65 (15.4%)
+- **Completed:** 11 / 65 (16.9%)
 
 ---
 
@@ -13,7 +13,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Add Two Numbers
 - [ ] Merge Two Sorted Lists
 - [ ] Remove Linked List Elements
-- [ ] Reverse Linked List
+- [x] [Reverse Linked List](./Java/Easy/Reverse Linked List/)
 - [ ] Delete Node in a Linked List
 - [ ] Middle of the Linked List
 - [ ] Convert Binary Number in a Linked List to Integer
