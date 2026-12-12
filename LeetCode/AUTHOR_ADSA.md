@@ -92,7 +92,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Number of Atoms
 
 ### 📂 Module  2.5: Monotonic Stack & Next Elem
-- [x] [Next Greater Element I](./Java/Easy/Next Greater Element I/)
+- [x] [Next Greater Element I](./Java/Easy/496. Next Greater Element I/)
 - [ ] Next Greater Element II
 - [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
 - [x] [Final Prices With a Special Discount in a Shop](./Java/Easy/1570. Final Prices With a Special Discount in a Shop/)
