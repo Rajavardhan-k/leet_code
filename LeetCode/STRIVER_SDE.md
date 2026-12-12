@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 27 / 76 (35.5%)
+- **Completed:** 28 / 76 (36.8%)
 
 ---
 
@@ -65,7 +65,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [x] [Next Greater Element I](./Java/Easy/496. Next Greater Element I/)
 - [ ] Next Greater Element II
-- [ ] Largest Rectangle in Histogram
+- [x] [Largest Rectangle in Histogram](./Java/Hard/Largest Rectangle in Histogram/)
 - [ ] Sliding Window Maximum
 - [ ] Min Stack
 - [x] [Rotting Oranges](./Java/Medium/994. Rotting Oranges/)
