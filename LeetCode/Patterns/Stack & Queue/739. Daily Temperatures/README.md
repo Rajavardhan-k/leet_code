@@ -8,8 +8,8 @@
 Array, Stack, Monotonic Stack
 
 ### 🚀 Performance
-- **Runtime:** 76 ms
-- **Memory:** 106.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
