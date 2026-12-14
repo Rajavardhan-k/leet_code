@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 36 / 238 (15.1%)
+- **Completed:** 37 / 238 (15.5%)
 
 ---
 
@@ -294,7 +294,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Evaluate Reverse Polish Notation
 - [ ] Basic Calculator
 - [ ] Basic Calculator II
-- [ ] Backspace String Compare
+- [x] [Backspace String Compare](./Java/Easy/Backspace String Compare/)
 - [ ] Baseball Game
 - [ ] Longest Valid Parentheses
 - [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
