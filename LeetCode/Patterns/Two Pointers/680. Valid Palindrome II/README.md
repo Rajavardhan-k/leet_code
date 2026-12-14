@@ -8,8 +8,8 @@
 Two Pointers, String, Greedy
 
 ### 🚀 Performance
-- **Runtime:** 5 ms
-- **Memory:** 47.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
