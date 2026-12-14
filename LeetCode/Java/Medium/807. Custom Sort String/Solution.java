@@ -6,10 +6,10 @@ class Solution {
         }
         StringBuilder ans=new StringBuilder();
         for (int i=0;i<order.length();i++) {
-            char c=order.charAt(i);
-            while (arr[c-'a']>0) {
-                ans.append(c);
-                arr[c-'a']--;
+            char ch=order.charAt(i);
+            while (arr[ch-'a']>0) {
+                ans.append(ch);
+                arr[ch-'a']--;
             }
         }
         for (int i=0;i<26;i++) {
