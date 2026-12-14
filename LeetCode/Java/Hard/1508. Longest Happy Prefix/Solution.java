@@ -10,7 +10,7 @@ class Solution {
         while (i<n) {
             if (s.charAt(i)==s.charAt(len)) {
                 len++;
-                lps[i] = len;
+                lps[i]=len;
                 i++;
             } else {
                 if (len!=0) {
@@ -21,6 +21,6 @@ class Solution {
                 }
             }
         }
-        return s.substring(0,lps[n - 1]);
+        return s.substring(0,lps[n-1]);
     }
 }
