@@ -8,8 +8,8 @@
 Two Pointers, String, Stack, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 42.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
