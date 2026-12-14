@@ -3,7 +3,7 @@ class Solution {
         int idx=-1;
         for(int i=nums.length-1;i>0;i--){
             if(nums[i]>nums[i-1]){
-                idx=i-1;
+                idx=-1;
                 int val=nums[i-1];
                 for(int j=nums.length-1;j>=0;j--){
                     if(nums[i]>val){
