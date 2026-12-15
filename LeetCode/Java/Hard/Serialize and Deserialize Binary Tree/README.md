@@ -1,6 +1,6 @@
 # 📝 Serialize and Deserialize Binary Tree (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/?envType=problem-list-v2&envId=tree)
+🔗 [Problem Link](https://leetcode.com/problems/serialize-and-deserialize-binary-tree)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
