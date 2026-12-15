@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 41 / 100 (41.0%)
+- **Completed:** 42 / 100 (42.0%)
 
 ---
 
@@ -61,7 +61,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Maximum Depth of Binary Tree](./Java/Easy/104. Maximum Depth of Binary Tree/)
 - [x] [Diameter of Binary Tree](./Java/Easy/543. Diameter of Binary Tree/)
 - [x] [Binary Tree Inorder Traversal](./Java/Easy/94. Binary Tree Inorder Traversal/)
-- [ ] Binary Tree Level Order Traversal
+- [x] [Binary Tree Level Order Traversal](./Java/Medium/Binary Tree Level Order Traversal/)
 - [x] [Convert Sorted Array to Binary Search Tree](./Java/Easy/108. Convert Sorted Array to Binary Search Tree/)
 - [ ] Validate Binary Search Tree
 - [x] [Lowest Common Ancestor of a Binary Tree](./Java/Medium/Lowest Common Ancestor of a Binary Tree/)
