@@ -89,7 +89,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Same Tree](./Java/Easy/100. Same Tree/)
 - [x] [Invert Binary Tree](./Java/Easy/226. Invert Binary Tree/)
 - [ ] Binary Tree Maximum Path Sum
-- [x] [Binary Tree Level Order Traversal](./Java/Medium/Binary Tree Level Order Traversal/)
+- [x] [Binary Tree Level Order Traversal](./Java/Medium/102. Binary Tree Level Order Traversal/)
 - [ ] Serialize and Deserialize Binary Tree
 - [ ] Subtree of Another Tree
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
