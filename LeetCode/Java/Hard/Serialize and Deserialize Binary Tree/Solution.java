@@ -10,13 +10,13 @@
 public class Codec {
 
     // Encodes a tree to a single string.
-    public TreeNode serialize(TreeNode root) {
-        return root;
+    public String serialize(TreeNode root) {
+        
     }
 
     // Decodes your encoded data to tree.
-    public TreeNode deserialize(TreeNode data) {
-        return data;
+    public TreeNode deserialize(String data) {
+        
     }
 }
 
