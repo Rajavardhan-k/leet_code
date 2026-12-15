@@ -85,7 +85,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Binary Tree Maximum Path Sum
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
 - [x] [Symmetric Tree](./Java/Easy/101. Symmetric Tree/)
-- [x] [Validate Binary Search Tree](./Java/Medium/Validate Binary Search Tree/)
+- [x] [Validate Binary Search Tree](./Java/Medium/98. Validate Binary Search Tree/)
 - [x] [Lowest Common Ancestor of a Binary Search Tree](./Java/Medium/Lowest Common Ancestor of a Binary Search Tree/)
 - [x] [Kth Smallest Element in a BST](./Java/Medium/Kth Smallest Element in a BST/)
 - [ ] Serialize and Deserialize Binary Tree

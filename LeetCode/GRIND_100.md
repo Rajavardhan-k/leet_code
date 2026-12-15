@@ -63,7 +63,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Binary Tree Inorder Traversal](./Java/Easy/94. Binary Tree Inorder Traversal/)
 - [x] [Binary Tree Level Order Traversal](./Java/Medium/102. Binary Tree Level Order Traversal/)
 - [x] [Convert Sorted Array to Binary Search Tree](./Java/Easy/108. Convert Sorted Array to Binary Search Tree/)
-- [x] [Validate Binary Search Tree](./Java/Medium/Validate Binary Search Tree/)
+- [x] [Validate Binary Search Tree](./Java/Medium/98. Validate Binary Search Tree/)
 - [x] [Lowest Common Ancestor of a Binary Tree](./Java/Medium/Lowest Common Ancestor of a Binary Tree/)
 - [x] [Kth Smallest Element in a BST](./Java/Medium/Kth Smallest Element in a BST/)
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
