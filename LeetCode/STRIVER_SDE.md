@@ -68,7 +68,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Largest Rectangle in Histogram](./Java/Hard/84. Largest Rectangle in Histogram/)
 - [ ] Sliding Window Maximum
 - [ ] Min Stack
-- [x] [Rotting Oranges](./Java/Medium/994. Rotting Oranges/)
+- [x] [Rotting Oranges](./Java/Medium/Rotting Oranges/)
 - [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
 
 ### 📂 Binary Tree & BST
