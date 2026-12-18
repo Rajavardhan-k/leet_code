@@ -39,7 +39,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [House Robber II](./Java/Medium/213. House Robber II/)
 - [ ] Decode Ways
 - [x] [Unique Paths](./Java/Medium/62. Unique Paths/)
-- [x] [Jump Game](./Java/Medium/Jump Game/)
+- [x] [Jump Game](./Java/Medium/55. Jump Game/)
 
 ### 📂 Graph
 - [ ] Clone Graph
