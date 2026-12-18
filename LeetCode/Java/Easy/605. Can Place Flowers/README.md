@@ -8,7 +8,7 @@
 Array, Greedy
 
 ### 🚀 Performance
-- **Runtime:** 97 ms
+- **Runtime:** 1 ms
 - **Memory:** 47.2 MB
 
 ---
