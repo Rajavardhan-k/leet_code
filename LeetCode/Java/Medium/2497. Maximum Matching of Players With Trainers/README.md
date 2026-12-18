@@ -8,8 +8,8 @@
 Array, Two Pointers, Greedy, Sorting
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 267 ms
+- **Memory:** 90.3 MB
 
 ---
 
