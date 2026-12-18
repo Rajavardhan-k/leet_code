@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 33 / 75 (44.0%)
+- **Completed:** 34 / 75 (45.3%)
 
 ---
 
@@ -43,7 +43,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 
 ### 📂 Graph
 - [ ] Clone Graph
-- [ ] Course Schedule
+- [x] [Course Schedule](./Java/Medium/Course Schedule/)
 - [ ] Pacific Atlantic Water Flow
 - [x] [Number of Islands](./Java/Medium/200. Number of Islands/)
 - [ ] Longest Consecutive Sequence

@@ -1,0 +1,33 @@
+class Solution {
+    public boolean canFinish(int numcourses, int[][] mat) {
+        ArrayList<ArrayList<Integer>> adj= new ArrayList<>();
+        for(int i=0;i<numcourses;i++){
+            adj.add(new ArrayList<>());
+        }
+        for(int i=0;i<mat.length;i++){
+            adj.get(mat[i][1]).add(mat[i][0]);
+        }
+        
+        ArrayList<Integer> ans= new ArrayList<Integer> ();
+        int indeg[]=new int[adj.size()];
+
+        for(ArrayList<Integer> al:adj){
+            for(int i:al){
+                indeg[i]++;
+            }
+        }
+         Queue<Integer> q= new LinkedList<>();
+         for(int i=0;i<adj.size();i++){
+            if(indeg[i]==0) q.add(i);
+        }
+        while(! q.isEmpty()){
+            int node=q.poll();
+            ans.add(node);
+            for(int i:adj.get(node)){
+                indeg[i]--;
+                if(indeg[i]==0) q.add(i);
+            }
+        }
+         return ans.size()==numcourses;
+    }
+}
