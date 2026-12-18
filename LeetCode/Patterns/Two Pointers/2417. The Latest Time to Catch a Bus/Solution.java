@@ -6,8 +6,8 @@ class Solution {
         int count=0;
         for (int j=0;j<buses.length;j++) {
             count=0;
-            for (int i=0; i < capacity; i++) {
-                if (p < passengers.length && passengers[p] <= buses[j]) {
+            for (int i=0; i<capacity;i++) {
+                if (p<passengers.length&&passengers[p]<=buses[j]) {
                     p++;
                     count++;
                 } else {
@@ -15,8 +15,13 @@ class Solution {
                 }
             }
         }
-        int ans = (count < capacity) ? buses[buses.length - 1] : passengers[p - 1];
-        while (p > 0 && passengers[p - 1] == ans) {
+        int ans;
+        if (count<capacity) {
+            ans=buses[buses.length-1];
+        } else {
+            ans=passengers[p-1];
+        }
+        while (p>0&&passengers[p-1]==ans) {
             ans--;
             p--;
         }
