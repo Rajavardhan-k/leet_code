@@ -14,7 +14,7 @@ class Solution {
                 i=i+2;
             }
             else{
-                i++;
+                i=;
             }
         }
         if(count>=n){
