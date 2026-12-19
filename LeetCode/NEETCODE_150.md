@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 50 / 150 (33.3%)
+- **Completed:** 51 / 150 (34.0%)
 
 ---
 
@@ -118,7 +118,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Walls and Gates
 - [x] [Course Schedule](./Java/Medium/207. Course Schedule/)
 - [ ] Course Schedule II
-- [ ] Redundant Connection
+- [x] [Redundant Connection](./Java/Medium/Redundant Connection/)
 - [ ] Number of Connected Components in an Undirected Graph
 - [ ] Graph Valid Tree
 - [x] [Word Ladder](./Java/Hard/127. Word Ladder/)
