@@ -85,7 +85,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 ### 📂 Module  2.4: Expression Evaluation & Par
 - [ ] Evaluate Reverse Polish Notation
 - [ ] Basic Calculator
-- [x] [Basic Calculator II](./Java/Medium/Basic Calculator II/)
+- [x] [Basic Calculator II](./Java/Medium/227. Basic Calculator II/)
 - [ ] Clumsy Factorial
 - [ ] Decode String
 - [ ] Decode String at Index

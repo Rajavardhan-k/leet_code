@@ -293,7 +293,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 PART  2: STACKS Topics Covered: 1. Stack
 - [ ] Evaluate Reverse Polish Notation
 - [ ] Basic Calculator
-- [x] [Basic Calculator II](./Java/Medium/Basic Calculator II/)
+- [x] [Basic Calculator II](./Java/Medium/227. Basic Calculator II/)
 - [x] [Backspace String Compare](./Java/Easy/874. Backspace String Compare/)
 - [ ] Baseball Game
 - [ ] Longest Valid Parentheses
