@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 45 / 100 (45.0%)
+- **Completed:** 46 / 100 (46.0%)
 
 ---
 
@@ -86,7 +86,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 ### 📂 Graph & Trie
 - [x] [Number of Islands](./Java/Medium/200. Number of Islands/)
 - [x] [Course Schedule](./Java/Medium/207. Course Schedule/)
-- [ ] Implement Trie (Prefix Tree)
+- [x] [Implement Trie (Prefix Tree)](./Java/Medium/Implement Trie Prefix Tree/)
 
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./Java/Easy/70. Climbing Stairs/)
