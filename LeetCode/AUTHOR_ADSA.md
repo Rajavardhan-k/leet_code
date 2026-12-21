@@ -98,7 +98,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [x] [Final Prices With a Special Discount in a Shop](./Java/Easy/1570. Final Prices With a Special Discount in a Shop/)
 - [ ] 132 Pattern
 - [x] [Largest Rectangle in Histogram](./Java/Hard/84. Largest Rectangle in Histogram/)
-- [x] [Trapping Rain Water](./Java/Hard/Trapping Rain Water/)
+- [x] [Trapping Rain Water](./Java/Hard/42. Trapping Rain Water/)
 
 ### 📂 Module  2.6: Stack Design & History Simu
 - [ ] Design Browser History
