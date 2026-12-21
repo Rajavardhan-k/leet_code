@@ -14,7 +14,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Pascal's Triangle](./Java/Easy/118. Pascals Triangle/)
 - [x] [Next Permutation](./Java/Medium/31. Next Permutation/)
 - [x] [Maximum Subarray](./Java/Medium/53. Maximum Subarray/)
-- [x] [Sort Colors](./Java/Medium/75. Sort Colors/)
+- [x] [Sort Colors](./Java/Medium/Sort Colors/)
 - [x] [Best Time to Buy and Sell Stock](./Java/Easy/121. Best Time to Buy and Sell Stock/)
 - [ ] Rotate Image
 - [x] [Merge Intervals](./Java/Medium/56. Merge Intervals/)
