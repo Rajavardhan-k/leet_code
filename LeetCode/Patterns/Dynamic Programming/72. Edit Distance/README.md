@@ -8,7 +8,7 @@
 String, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** 5 ms
+- **Runtime:** 97 ms
 - **Memory:** 46.6 MB
 
 ---

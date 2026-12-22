@@ -7,9 +7,6 @@ class Solution {
             memo[i][j]=find(s1,s2,i+1,j+1,memo);
         }
         else{
-            find(s1,s2,i+1,j,memo);
-            find(s1,s2,i,j+1,memo);
-            find(s1,s2,i+1,j+1,memo);
             memo[i][j]=1+Math.min(find(s1,s2,i+1,j,memo),Math.min(find(s1,s2,i,j+1,memo),find(s1,s2,i+1,j+1,memo)));
         }
         return memo[i][j];
