@@ -95,7 +95,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Course Schedule](./Java/Medium/207. Course Schedule/)
 - [x] [Number of Islands](./Java/Medium/200. Number of Islands/)
 - [ ] Longest Increasing Subsequence
-- [x] [Longest Common Subsequence](./Java/Medium/Longest Common Subsequence/)
+- [x] [Longest Common Subsequence](./Java/Medium/1250. Longest Common Subsequence/)
 - [ ] 01 Knapsack
 - [ ] Edit Distance
 - [ ] Coin Change
