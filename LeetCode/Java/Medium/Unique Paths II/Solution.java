@@ -10,6 +10,7 @@ class Solution {
         return memo[i][j];
     }
     public int uniquePathsWithObstacles(int[][] arr) {
+        i
         int memo[][]=new int[arr.length][arr[0].length];
         for (int[] row : memo) {
             Arrays.fill(row,-1);
