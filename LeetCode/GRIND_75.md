@@ -31,7 +31,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./Java/Easy/70. Climbing Stairs/)
 - [ ] Coin Change
-- [x] [Longest Increasing Subsequence](./Java/Medium/300. Longest Increasing Subsequence/)
+- [x] [Longest Increasing Subsequence](./Java/Medium/Longest Increasing Subsequence/)
 - [x] [Longest Common Subsequence](./Java/Medium/Longest Common Subsequence/)
 - [ ] Word Break
 - [x] [Combination Sum](./Java/Medium/39. Combination Sum/)
