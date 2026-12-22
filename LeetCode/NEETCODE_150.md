@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 55 / 150 (36.7%)
+- **Completed:** 56 / 150 (37.3%)
 
 ---
 
@@ -146,7 +146,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Interleaving String
 - [ ] Longest Increasing Path in a Matrix
 - [ ] Distinct Subsequences
-- [ ] Edit Distance
+- [x] [Edit Distance](./Java/Medium/Edit Distance/)
 - [ ] Burst Balloons
 - [ ] Regular Expression Matching
 
