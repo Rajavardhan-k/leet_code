@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 39 / 76 (51.3%)
+- **Completed:** 40 / 76 (52.6%)
 
 ---
 
@@ -94,7 +94,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Clone Graph
 - [x] [Course Schedule](./Java/Medium/207. Course Schedule/)
 - [x] [Number of Islands](./Java/Medium/200. Number of Islands/)
-- [ ] Longest Increasing Subsequence
+- [x] [Longest Increasing Subsequence](./Java/Medium/Longest Increasing Subsequence/)
 - [x] [Longest Common Subsequence](./Java/Medium/Longest Common Subsequence/)
 - [ ] 01 Knapsack
 - [ ] Edit Distance

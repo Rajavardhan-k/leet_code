@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 37 / 75 (49.3%)
+- **Completed:** 38 / 75 (50.7%)
 
 ---
 
@@ -31,7 +31,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./Java/Easy/70. Climbing Stairs/)
 - [ ] Coin Change
-- [ ] Longest Increasing Subsequence
+- [x] [Longest Increasing Subsequence](./Java/Medium/Longest Increasing Subsequence/)
 - [x] [Longest Common Subsequence](./Java/Medium/Longest Common Subsequence/)
 - [ ] Word Break
 - [x] [Combination Sum](./Java/Medium/39. Combination Sum/)
