@@ -1,6 +1,6 @@
 # 📝 Longest Common Subsequence (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-common-subsequence/)
+🔗 [Problem Link](https://leetcode.com/problems/longest-common-subsequence)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
