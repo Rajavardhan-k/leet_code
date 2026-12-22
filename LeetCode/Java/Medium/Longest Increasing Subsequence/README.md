@@ -1,6 +1,6 @@
 # 📝 Longest Increasing Subsequence (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-increasing-subsequence/solutions/)
+🔗 [Problem Link](https://leetcode.com/problems/longest-increasing-subsequence/solutions/74824/javapython-binary-search-onlogn-time-wit-7sbd/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,7 +8,7 @@
 No tags found
 
 ### 🚀 Performance
-- **Runtime:** Successfully Evaluated
+- **Runtime:** N/A
 - **Memory:** N/A
 
 ---
