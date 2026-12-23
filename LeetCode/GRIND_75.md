@@ -95,7 +95,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
 - [x] [Validate Binary Search Tree](./Java/Medium/98. Validate Binary Search Tree/)
 - [x] [Kth Smallest Element in a BST](./Java/Medium/Kth Smallest Element in a BST/)
-- [x] [Lowest Common Ancestor of a Binary Search Tree](./Java/Medium/Lowest Common Ancestor of a Binary Search Tree/)
+- [x] [Lowest Common Ancestor of a Binary Search Tree](./Java/Medium/235. Lowest Common Ancestor of a Binary Search Tree/)
 - [x] [Implement Trie (Prefix Tree)](./Java/Medium/208. Implement Trie Prefix Tree/)
 - [ ] Design Add and Search Words Data Structure
 - [ ] Word Search II
