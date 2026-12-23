@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 43 / 238 (18.1%)
+- **Completed:** 44 / 238 (18.5%)
 
 ---
 
@@ -121,7 +121,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Best Time to Buy and Sell Stock](./Java/Easy/121. Best Time to Buy and Sell Stock/)
 - [ ] Best Time to Buy and Sell Stock II
 - [x] [Rotate Array](./Java/Medium/189. Rotate Array/)
-- [ ] Lemonade Change
+- [x] [Lemonade Change](./Java/Easy/890. Lemonade Change/)
 - [ ] Time Needed to Buy Tickets
 - [ ] Boats to Save People
 - [ ] Gas Station
